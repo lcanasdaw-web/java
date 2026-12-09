@@ -1,16 +1,45 @@
-# Esto lo he hecho para que no se suban los archivos compilados y de configuración local al repositorio
+HELP.md
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
 
-# Archivos compilados
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
 bin/
-*.class
+!**/src/main/**/bin/
+!**/src/test/**/bin/
 
-# Configuracion local de VS Code
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
 .vscode/
-
-# Archivos temporales
+### Logs ###
 *.log
-*.tmp
+hs_err_pid*.log
 
-# Archivos del sistema
-.DS_Store
-Thumbs.db
+### Environment ###
+.env
+.env.*
+!.env.example
