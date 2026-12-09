@@ -1,6 +1,6 @@
-package domain.shared.valueobjects;
+package com.example.deliverybooks.domain.shared.valueobjects;
 
-import domain.shared.validation.Check;
+import com.example.deliverybooks.domain.shared.validation.Check;
 import java.math.BigDecimal;
 import java.util.Currency;
 

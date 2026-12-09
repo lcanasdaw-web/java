@@ -1,8 +1,8 @@
-package domain.client;
+package com.example.deliverybooks.domain.client;
 
-import domain.shared.validation.Check;
-import domain.shared.valueobjects.Email;
-import domain.shared.valueobjects.Phone;
+import com.example.deliverybooks.domain.shared.validation.Check;
+import com.example.deliverybooks.domain.shared.valueobjects.Email;
+import com.example.deliverybooks.domain.shared.valueobjects.Phone;
 
 public class Client {
 

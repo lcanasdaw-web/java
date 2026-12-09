@@ -1,4 +1,4 @@
-package com.example.deliverybooks.persistence.unidirectonial.one_to_one;
+package com.example.deliverybooks.persistence.unidirectional.one_to_one;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

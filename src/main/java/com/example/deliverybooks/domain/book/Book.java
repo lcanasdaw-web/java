@@ -1,9 +1,9 @@
-package domain.book;
+package com.example.deliverybooks.domain.book;
 
-import domain.shared.validation.Check;
-import domain.shared.valueobjects.Isbn;
-import domain.shared.valueobjects.Money;
-import domain.shared.valueobjects.Weight;
+import com.example.deliverybooks.domain.shared.validation.Check;
+import com.example.deliverybooks.domain.shared.valueobjects.Isbn;
+import com.example.deliverybooks.domain.shared.valueobjects.Money;
+import com.example.deliverybooks.domain.shared.valueobjects.Weight;
 
 public class Book {
 

@@ -1,6 +1,6 @@
-package domain.shared.valueobjects;
+package com.example.deliverybooks.domain.shared.valueobjects;
 
-import domain.shared.validation.Check;
+import com.example.deliverybooks.domain.shared.validation.Check;
 
 public record Isbn(String value) {
 

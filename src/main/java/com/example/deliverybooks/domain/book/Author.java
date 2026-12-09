@@ -1,6 +1,6 @@
-package domain.book;
+package com.example.deliverybooks.domain.book;
 
-import domain.shared.validation.Check;
+import com.example.deliverybooks.domain.shared.validation.Check;
 
 public class Author {
 

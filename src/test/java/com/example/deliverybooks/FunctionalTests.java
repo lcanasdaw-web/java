@@ -1,15 +1,15 @@
-package test;
+package com.example.deliverybooks;
 
-import domain.client.Client;
-import domain.book.Author;
-import domain.book.Book;
-import domain.book.Publisher;
-import domain.shared.valueobjects.Email;
-import domain.shared.valueobjects.Isbn;
-import domain.shared.valueobjects.Money;
-import domain.shared.valueobjects.Phone;
-import domain.shared.valueobjects.Weight;
-import domain.shared.valueobjects.WeightUnit;
+import com.example.deliverybooks.domain.client.Client;
+import com.example.deliverybooks.domain.book.Author;
+import com.example.deliverybooks.domain.book.Book;
+import com.example.deliverybooks.domain.book.Publisher;
+import com.example.deliverybooks.domain.shared.valueobjects.Email;
+import com.example.deliverybooks.domain.shared.valueobjects.Isbn;
+import com.example.deliverybooks.domain.shared.valueobjects.Money;
+import com.example.deliverybooks.domain.shared.valueobjects.Phone;
+import com.example.deliverybooks.domain.shared.valueobjects.Weight;
+import com.example.deliverybooks.domain.shared.valueobjects.WeightUnit;
 
 import java.math.BigDecimal;
 import java.util.Currency;

@@ -1,4 +1,4 @@
-package com.example.deliverybooks.persistence.unidirectonial.one_to_many;
+package com.example.deliverybooks.persistence.unidirectional.one_to_many;
 
 import java.util.List;
 import jakarta.persistence.Entity;

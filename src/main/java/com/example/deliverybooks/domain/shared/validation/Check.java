@@ -1,4 +1,4 @@
-package domain.shared.validation;
+package com.example.deliverybooks.domain.shared.validation;
 
 import java.math.BigDecimal;
 
