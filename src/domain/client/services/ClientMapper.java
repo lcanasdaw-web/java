@@ -18,13 +18,16 @@ public class ClientMapper {
                 c.getBirthDate());
     }
 
-    public static InputDtoClient EntityDtoFromEntity(Client c) {
-        return new InputDtoClient(
-                c.getLegalID(),
-                c.getEmail(),
-                c.getPhone(),
-                c.getAddress(),
-                c.getName(),
-                c.getBirthDate());
-    }
 }
+
+/*
+ * public static InputDtoClient EntityDtoFromEntity(Client c) {
+ * return new InputDtoClient(
+ * c.getLegalID(),
+ * c.getEmail(),
+ * c.getPhone(),
+ * c.getAddress(),
+ * c.getName(),
+ * c.getBirthDate());
+ * }
+ */
